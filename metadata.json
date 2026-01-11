@@ -1,0 +1,7 @@
+{
+  "name": "Hair Photo Contest Pro",
+  "description": "A high-end, private web application for professional hair photography contests, optimized for judges' fast review and seamless participant submissions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
